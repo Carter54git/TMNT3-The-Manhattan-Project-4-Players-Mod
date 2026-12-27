@@ -22,7 +22,7 @@ with zipfile.ZipFile(z,'w',8) as a:
  a.writestr('README.txt','Enable NES Four Score for 3 or 4 players. Map each controller separately. Start from power-on. For 2 players no adapter is required. Build with Python and py65 using original files under roms/ru and roms/us. Test with FCEUmm x64 under fce21/, Pillow, campaign.py then validate.py. Bots refill lives.')
  for name in ['build.py','run29.py','campaign.py','audit29.py','report29.py','gallery29.py','validate.py','credits.py','hudcheck.py','endings.py','beach.py','pack.py','battle.py','roster.py','requirements.txt']:a.write(name,'src/'+name)
  a.write('README.md','src/README.md')
- a.write('docs/beach.png','src/docs/beach.png')
+ a.write('docs/team.png','src/docs/team.png')
  for t in tags:
   a.write('run29'+t+'/events','tests/'+t+'.log')
   for prefix in ['pad','proof']:a.write(prefix+t+'.txt','tests/'+prefix+t+'.txt')
