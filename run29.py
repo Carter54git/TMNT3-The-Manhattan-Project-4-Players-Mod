@@ -149,6 +149,7 @@ for i in range(start,1100000):
    inp=(inp&240)|(1 if (i+j*7)%46<5 else 0)|(2 if (i+j*7)%9<4 else 0)
    if i%500<130:inp=(128 if i%1000<500 else 64)|(3 if i%12<4 else 0)
   if num==4 and ed=="us" and l==4 and x>1800 and not foes:inp=128 | int(i%40<5)
+  if num==4 and ed=="ru" and l==12 and x<440 and not foes:inp=128 | (1 if i%45<4 else 0)
   pads.append((inp&252)|((inp&1)<<1)|((inp&2)>>1))
  step(1,*pads)
 
@@ -167,3 +168,4 @@ for i in range(start,1100000):
 
 
 print('roster',roster,'checks',checks,'refills',res,file=log)
+

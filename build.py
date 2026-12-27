@@ -179,6 +179,23 @@ def make(ed):
   put(0x6eb4,[0,128,0])
   put(0x6eb8,[34,44,47])
   emit(0xfad5,'JSR @hud')
+  # In 4P keep the native depth list instead of alternating X bands.
+  # The second pass already draws every actor not marked by pass one.
+  assert run or prg[0x7d34f:0x7d352]==bytes.fromhex('a5236a')
+  emit(0x934f,'JMP $6ec0')
+  emit(0x6ec0,'''
+  LDA $7ff0
+  CMP #$03
+  BNE @normalBands
+  LDA $40
+  CMP #$0e
+  BNE @normalBands
+  LDA #$ff
+  JMP $9356
+  normalBands:
+  LDA $23
+  ROR A
+  JMP $9352''')
   emit(0x930f,'JSR @extraSprites')
   put(0x9312,[234])
   emit(0xf853,'JSR @exit')
@@ -674,6 +691,23 @@ def make(ed):
   STA $7478,X
   STA $7488,X
   STA $74f5,X
+  LDA $58
+  BNE @sameDepth
+  LDA $7ff0
+  CMP #$03
+  BNE @sameDepth
+  TXA
+  BEQ @frontLeft
+  LDA #$0a
+  frontLeft:
+  CLC
+  ADC #$b4
+  STA $0496,X
+  STA $04a6,X
+  SBC #$2f
+  STA $7496,X
+  STA $74a6,X
+  sameDepth:
   DEX
   BPL @spread
   RTS
