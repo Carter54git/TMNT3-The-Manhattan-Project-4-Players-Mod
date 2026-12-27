@@ -1,0 +1,8 @@
+exec(open('audit29.py').read().split("if len(sys.argv)>3")[0])
+step(25,64,64,128,0)
+step(13,0,64,0,0)
+step(4,128,128,64,64)
+step(6,2,1,2,1)
+capture("beach")
+step(8,2,1,2,1)
+capture("beach2")

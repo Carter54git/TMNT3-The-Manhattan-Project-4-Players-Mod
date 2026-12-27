@@ -1,0 +1,16 @@
+*.nes
+*.zip
+*.dll
+__pycache__/
+roms/
+fce21/
+run29??/
+FourScore-release/
+check29-*
+/beach*.png
+/proof*.txt
+/pad*.txt
+run29???/
+campaign.log
+probe.png
+TMNT-NES-alpha2.html
