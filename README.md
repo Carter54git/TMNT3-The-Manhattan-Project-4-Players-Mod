@@ -5,9 +5,9 @@
 
 [**Download ROMs**](https://github.com/Carter54git/TMNT3-The-Manhattan-Project-4-Players-Mod/releases/latest)　•　[Play online](https://tmnt3.rgc.zone/)　•　[Telegram](https://t.me/gamebase54)
 
-<img src="docs/beach.png" width="512" alt="Leo and Mike jump above Raph and Don on the opening beach, with all four portraits and health bars visible">
+<img src="docs/team.png" width="780" alt="All four turtles on the opening beach with the two-row HUD">
 
-*Four brothers. Four controllers. One trip from the beach to Manhattan.*
+*Web version · Веб-версия*
 
 [Русский](#ru)　•　[Build & test](#build)
 
