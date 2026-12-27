@@ -196,6 +196,28 @@ def make(ed):
   LDA $23
   ROR A
   JMP $9352''')
+  # Four players: place P1/P2 before ordinary enemies. The first
+  # pass marks emitted actors, so the second pass never duplicates them.
+  assert run or prg[0x7d37e:0x7d386]==bytes.fromhex('850a2940c51ad02e')
+  emit(0x937e,'JSR $6ee0')
+  put(0x9381,[234,234,234])
+  emit(0x6ee0,'''
+  STA $0a
+  LDA $1a
+  CMP #$ff
+  BNE @bands
+  CPY #$02
+  BCS @lateObject
+  CMP #$ff
+  RTS
+  lateObject:
+  LDA #$01
+  RTS
+  bands:
+  LDA $0a
+  AND #$40
+  CMP $1a
+  RTS''')
   emit(0x930f,'JSR @extraSprites')
   put(0x9312,[234])
   emit(0xf853,'JSR @exit')

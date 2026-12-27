@@ -15,7 +15,7 @@
 
 ## Couch co-op on NES
 
-[Sprite tests · Проверка спрайтов](docs/sprites.md) — v0.2.2 reduces priority flicker. Crowded scanlines can still hide parts of a character.
+[FCEUX · 0.2.3 · Скриншоты](docs/fceux.md) · [Sprite tests · Проверка спрайтов](docs/sprites.md) — v0.2.2 reduces priority flicker. Crowded scanlines can still hide parts of a character.
 
 Pick **3 PLAYERS** or **4 PLAYERS** from the title screen. All four turtles share the original playfield. Each player gets a portrait, name, health bar and life counter in the bottom panel. The mod keeps each turtle assigned to the same player after a respawn.
 
